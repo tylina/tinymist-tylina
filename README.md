@@ -70,11 +70,6 @@ This initial integration targets paged Typst documents. HTML WYSIWYG, native
 resource creation from the visual tools and collaborative edits during an
 uncommitted Lens draft are not complete VS Code workflows yet.
 
-## Local submodule origin
+## Source and license
 
-During local development, the parent records a local bare origin under
-`local/tinymist-tylina.git`. No public repository URL is assumed. After creating
-its GitHub repository, change this checkout's remote and the parent submodule URL
-with `git remote set-url origin …` and
-`git submodule set-url integrations/tinymist-tylina …`. Commit the parent pointer after the child commit
-is available at the chosen origin.
+This integration is maintained alongside the [Tylina core](https://github.com/tylina/tylina) and is licensed under the [MIT License](LICENSE). Third-party components retain their own licenses. Clone the core with its submodules to build the matching renderer and runtime.

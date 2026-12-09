@@ -4,7 +4,7 @@
   "description": "Edit Typst documents visually in Tinymist previews, with VS Code owning source, workspace and undo.",
   "version": "0.15.3-alpha.1",
   "publisher": "tylina",
-  "license": "UNLICENSED",
+  "license": "MIT",
   "engines": {
     "vscode": "^1.100.0"
   },
