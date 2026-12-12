@@ -5,6 +5,10 @@
   "version": "0.15.3-alpha.1",
   "publisher": "tylina",
   "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/tylina/tinymist-tylina.git"
+  },
   "engines": {
     "vscode": "^1.100.0"
   },
